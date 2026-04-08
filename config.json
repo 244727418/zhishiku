@@ -1,0 +1,10 @@
+{
+    "api_key": "",
+    "api_base": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "prompt": "请根据用户问题，从以下知识点标题中选出最匹配的若干个，并给出匹配度评价（如\"完全匹配\"、\"高度相似\"、\"有点相关\"等，不超过10字）。返回JSON格式：[{\"title\": \"标题\", \"score\": 0.9, \"comment\": \"评价\"}]",
+    "vector_model": "paraphrase-multilingual-MiniLM-L12-v2",
+    "reranker_model": "BAAI/bge-reranker-base",
+    "use_reranker": false,
+    "chroma_db_path": "./chroma_db"
+}

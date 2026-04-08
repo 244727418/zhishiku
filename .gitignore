@@ -1,0 +1,31 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 打包相关
+build/
+dist/
+发布包/
+*.spec
+
+# IDE
+.vscode/
+
+# 数据库文件（用户数据，不备份）
+*.db
+knowledge_base/
+vector_store/
+
+# 模型文件（太大）
+models/
+
+# 运行时缓存
+.kb_file_cache.json
+
+# 调试文件
+debug_*.py
+test_*.py
+diagnose_*.py
+
+# 临时文件
+文件列表.txt
